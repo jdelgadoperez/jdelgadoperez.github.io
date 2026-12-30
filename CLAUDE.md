@@ -54,8 +54,9 @@ The site uses a dark gradient theme with:
 
 1. **Header Section**: Name, title, location with animated entrance
 2. **Bio Section**: Professional summary with staggered animation
-3. **Connect Section**: Social links (GitHub, LinkedIn, email) with hover effects
-4. **Background Effects**: SVG grain texture and animated particle system
+3. **Experience Section**: Career timeline, newest first (early web roles grouped); keep roles and dates in step with LinkedIn
+4. **Connect Section**: Social links (GitHub, LinkedIn, email) with hover effects
+5. **Background Effects**: SVG grain texture and animated particle system
 
 ## Making Changes
 
